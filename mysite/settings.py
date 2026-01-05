@@ -135,4 +135,6 @@ EMAIL_HOST_USER = 'bhavyprajapati716@gmail.com'
 EMAIL_HOST_PASSWORD = 'hzog jzez bbpv skgm'
 
 STRIPE_PUBLIC_KEY = 'pk_test_51Sjvoq3YMMa9auUlYsXcQQF9Hta6M8JjHMY2jvKU9xHCy4WvqwyylxK7JjTM8QEJSOIpAoAuhQoMKhwC6xGNzC1X000O2fDXbQ'
-STRIPE_PRIVATE_KEY = 'sk_test_51Sjvoq3YMMa9auUlay94u9QwpzLny9yOmUNtiBAc2tWh15Zg3gcDaaE7fRJi7YRNz25d8qsow2hmEihooQ1kcyv5003JvGRmQ7'
+import os
+
+STRIPE_SECRET_KEY = os.getenv("STRIPE_SECRET_KEY")
